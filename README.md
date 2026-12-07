@@ -36,7 +36,7 @@ Modern offline-first desktop companion application for tabletop role-playing gam
 
 * **Architecture**: Tauri (Rust backend) + React 18, TypeScript, Tailwind CSS, Vite
 * **Features**: Complete rules database, automated character sheet, initiative tracker, loot generator, animated dice rolling, and local offline data storage
-* **Latest Release**: [v2.1.1 for Windows](https://github.com/AlexeyMaster67/TTRPG-Helper/releases/tag/v2.1.1)
+* **Latest Release**: [v3.0.0 for Windows](https://github.com/AlexeyMaster67/TTRPG-Helper/releases/tag/v3.0.0)
 
 ---
 
